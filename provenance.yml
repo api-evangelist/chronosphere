@@ -8,6 +8,9 @@ artifacts:
   a2a/chronosphere-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/chronosphere-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/chronosphere-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
@@ -16,6 +19,9 @@ artifacts:
     evidence: declared in the artifact
   authentication/chronosphere-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/chronosphere-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   capabilities/chronosphere-capability-edges.yml:
     method: unknown
@@ -258,6 +264,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/chronosphere-hosts.yml:
@@ -998,7 +1007,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1070,6 +1079,12 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/chronosphere-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -1079,6 +1094,9 @@ artifacts:
   llms/chronosphere-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/chronosphere-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/chronosphere-docs-mcp-tools.json:
     method: unknown
     evidence: no authorship recorded
@@ -1275,113 +1293,287 @@ artifacts:
   openapi/chronosphere-tracetoptagconfig-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/chronosphere-azuremetricsintegration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-bucket-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-bucket-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-classicdashboard-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-classicdashboard-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-cloud-integration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-collection-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-collection-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-commandcentergroup-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-config-v1-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-configunstable-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-consumptionbudget-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-consumptionconfig-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-dashboard-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-dashboard-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-data-v1-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/chronosphere-dataset-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-dataset-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-datav1-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-derivedlabel-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-derivedlabel-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-derivedmetric-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-derivedmetric-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-droprule-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-droprule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-external-connection-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-gcpmetricsintegration-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-gcpmetricsintegration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-grafana-dashboard-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-grafanadashboard-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-linktemplate-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-logallocationconfig-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-logallocationconfig-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-logcontrolconfig-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-logingestconfig-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-logingestconfig-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-logprimarykey-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-logretentionconfig-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-logscaleaction-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-logscaleaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-logscalealert-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-logscalealert-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-mappingrule-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-mappingrule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-metricusagesbylabelname-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-metricusagesbymetricname-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-monitor-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-monitor-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-mutingrule-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-mutingrule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-noopentity-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-notebook-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-notification-policy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-notificationpolicy-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/chronosphere-notifier-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-notifier-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-objectdiscoveryrule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-otelmetricsingestion-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-otelmetricsingestion-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-queryresourcepools-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-recordingrule-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-recordingrule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-resource-pools-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-resourcepools-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/chronosphere-rolluprule-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-rolluprule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-ruleevaluations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-savedtracesearch-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-service-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-service-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-service-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-serviceaccount-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-serviceattribute-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-slo-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-slo-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-state-v1-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-syncprometheus-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-synthetictest-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-team-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-team-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-tracebehavior-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-tracebehavior-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-tracebehaviorconfig-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-tracebehaviorconfig-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-tracejaegerremotesamplingstrategy-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-tracejaegerremotesamplingstrategy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-tracemetricsrule-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-tracemetricsrule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/chronosphere-tracetailsamplingrules-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/chronosphere-tracetailsamplingrules-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/chronosphere-tracetoptagconfig-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/chronosphere-packages.yml:
     method: searched
     evidence: declared in the artifact
   plans/chronosphere-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/chronosphere-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   rate-limits/chronosphere-rate-limits.yml:
     method: searched
